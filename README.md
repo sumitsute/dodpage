@@ -5,7 +5,7 @@ A web-based facilitator for a participatory workshop designed to foster dialogue
 
 ---
 
-[![Static Badge](https://img.shields.io/badge/🔗-Live-blue?style=flat-square&)](https://www.dod.sumitsute.com/) [![Static Badge](https://img.shields.io/badge/</>-Repo-blue?style=flat-square)](https://github.com/sutesumit/dodpage)
+[![Static Badge](https://img.shields.io/badge/🔗-Live-blue?style=flat-square&)](https://www.dod.sumitsute.com/) [![Static Badge](https://img.shields.io/badge/</>-Repo-blue?style=flat-square)](https://github.com/sumitsute/dodpage)
 
 
 ## Overview
@@ -56,7 +56,7 @@ Clone the repository and install dependencies:
 
 ```sh
 # Clone the repo
-git clone https://github.com/sutesumit/dodpage.git
+git clone https://github.com/sumitsute/dodpage.git
 cd dodpage
 
 # Install dependencies
